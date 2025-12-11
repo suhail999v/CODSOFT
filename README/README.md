@@ -1,61 +1,68 @@
-# 🌐 CODSOFT Web Development Internship – Level 1 Tasks
+# 🚀 CODSOFT Web Development Internship – Level 1 Tasks
 
-This repository contains all the tasks I completed during the **CODSOFT Web Development Internship (Level 1)**.  
-Each task is built using **HTML, CSS, and JavaScript**, focusing on clean structure, responsive design, and beginner-friendly web development concepts.
+This repository contains all the Level-1 tasks completed during my **CODSOFT Web Development Internship**.  
+The tasks are built using **HTML, CSS, and JavaScript**, focusing on clean UI, responsive layouts, and beginner-friendly web development practices.
 
 ---
 
-## ✅ Task 1 – Portfolio Website
-A personal portfolio website built using HTML & CSS.
+## 📁 **Folder Structure**
+CODSOFT/
+├── task1/ → Portfolio Website
+├── task2/ → Landing Page
+├── task3/ → Basic Calculator
+└── README.md
 
-### Features:
+---
+
+## ✅ **Task 1 – Portfolio Website**
+A personal portfolio website built using **HTML & CSS**.
+
+### **Features:**
 - Header with name/logo  
 - About section with profile image  
 - Skills section  
-- Projects showcase  
-- Resume (PDF) download link  
-- Contact section  
+- Projects section  
+- Resume download link (PDF)  
+- Contact details  
 - Footer  
 
-📁 **Folder:** `task1`
+📂 **Folder:** `task1`  
+🌐 **Live Demo:** _Add link here if you host on GitHub Pages_
 
 ---
 
-## ✅ Task 2 – Landing Page
-A creative landing page designed using HTML & CSS.
+## ✅ **Task 2 – Landing Page**
+A clean, responsive landing page created using **HTML & CSS only**.
 
-### Features:
-- Hero section with heading & description  
+### **Features:**
+- Modern hero section  
+- Beautiful feature cards  
 - Buttons (CTA)  
-- Service/Feature boxes  
-- Clean layout using flexbox/grid  
-- Footer  
+- Contact section  
+- Fully responsive structure  
+- Simple & beginner-friendly design  
 
-📁 **Folder:** `task2`
+📂 **Folder:** `task2`  
+🌐 **Live Demo:** _Add link here if hosted_
 
 ---
 
-## ✅ Task 3 – Calculator
-A basic calculator built using HTML, CSS & JavaScript.
+## ✅ **Task 3 – Basic Calculator**
+A functional calculator built using **HTML, CSS & JavaScript**.
 
-### Features:
+### **Features:**
 - Display screen  
-- Digit & operator buttons  
-- Event listeners for button clicks  
-- Perform +, –, ×, ÷ operations  
+- Number & operator buttons  
+- Addition, subtraction, multiplication, division  
 - Clear & equal buttons  
+- Event listeners for button clicks  
 
-📁 **Folder:** `task3`
-
----
-
-## 📌 How to Run the Projects
-1. Open any folder (`task1`, `task2`, or `task3`)  
-2. Open `index.html` in your browser  
+📂 **Folder:** `task3`  
+🌐 **Live Demo:** _Add link here if hosted_
 
 ---
 
-## 👨‍💻 Technologies Used
+## 🛠️ **Technologies Used**
 - HTML5  
 - CSS3  
 - JavaScript  
@@ -64,11 +71,41 @@ A basic calculator built using HTML, CSS & JavaScript.
 
 ---
 
-## 📬 Contact
-**Suhail Ahmed**  
-Email: your-email-here  
-LinkedIn: your-link-here  
-GitHub: your-github-link-here  
+## ▶️ **How to Run the Projects**
+1. Download or clone the repository  
+2. Open any task folder  
+3. Open `index.html` in your browser  
+
+Example:
 
 ---
 
+## 🌐 **GitHub Pages (Optional Live Hosting)**
+If you want to host any task:
+
+1. Go to your repository → Settings  
+2. Scroll to **Pages**  
+3. Select branch: `main`  
+4. Select folder: `/task1` (or `/task2`)  
+5. Save  
+
+GitHub will give you a **live URL**.
+
+---
+
+## 📬 **Contact**
+**Suhail Ahmed**  
+📧 Email: _suhail999v@gmail.com_  
+🔗 LinkedIn: _https://www.linkedin.com/in/suhail-ahmed-281a14327/_  
+🐙 GitHub: _https://github.com/suhail999v_
+
+---
+
+## ⭐ **Internship Completed Tasks**
+- [x] Task 1 — Portfolio Website  
+- [x] Task 2 — Landing Page  
+- [x] Task 3 — Calculator  
+
+---
+
+### 🎉 Thank you CODSOFT for this amazing learning opportunity!
